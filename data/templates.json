@@ -1,0 +1,478 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Plus Jakarta Sans",
+      "displayFontFamily": "Plus Jakarta Sans"
+    },
+    "Footer": {
+      "logo": "/main logo/logo.webp",
+      "logoAlt": "CCTVSecure — CCTV Installation Experts",
+      "quickLinks": [
+        {
+          "id": "fl-home",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "id": "fl-about",
+          "label": "About Us",
+          "href": "/#about"
+        },
+        {
+          "id": "fl-services",
+          "label": "Services",
+          "href": "/#services"
+        },
+        {
+          "id": "fl-why",
+          "label": "Why Choose Us",
+          "href": "/#why-choose-us"
+        },
+        {
+          "id": "fl-testimonials",
+          "label": "Testimonials",
+          "href": "/#testimonials"
+        },
+        {
+          "id": "fl-faqs",
+          "label": "FAQs",
+          "href": "/#faqs"
+        },
+        {
+          "id": "fl-contact",
+          "label": "Contact Us",
+          "href": "/#contact"
+        }
+      ],
+      "emailLabel": "Email Us",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "phoneLabel": "Call Us",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "addressLabel": "Our Address",
+      "address": "123 Main St, New York, NY, USA",
+      "socialLinks": [
+        {
+          "id": "f-social-fb",
+          "platform": "facebook",
+          "label": "Facebook",
+          "href": "https://facebook.com"
+        },
+        {
+          "id": "f-social-ig",
+          "platform": "instagram",
+          "label": "Instagram",
+          "href": "https://instagram.com"
+        },
+        {
+          "id": "f-social-yt",
+          "platform": "youtube",
+          "label": "YouTube",
+          "href": "https://youtube.com"
+        },
+        {
+          "id": "f-social-li",
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "href": "https://linkedin.com"
+        }
+      ],
+      "copyrightPrefix": "© 2026",
+      "copyrightBrand": "CCTVSecure.",
+      "copyrightSuffix": "All Rights Reserved.",
+      "poweredByPrefix": "Powered By",
+      "poweredByLabel": "Lestow",
+      "poweredByHref": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "HomeService": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "HomeServiceHeader2": {
+              "logo": "/main logo/logo.webp",
+              "logoAlt": "CCTVSecure — CCTV Installation Experts",
+              "address": "123 Main St, New York, NY, USA",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "socialLinks": [
+                {
+                  "id": "social-fb",
+                  "platform": "facebook",
+                  "label": "Facebook",
+                  "href": "https://facebook.com"
+                },
+                {
+                  "id": "social-ig",
+                  "platform": "instagram",
+                  "label": "Instagram",
+                  "href": "https://instagram.com"
+                },
+                {
+                  "id": "social-yt",
+                  "platform": "youtube",
+                  "label": "YouTube",
+                  "href": "https://youtube.com"
+                },
+                {
+                  "id": "social-li",
+                  "platform": "linkedin",
+                  "label": "LinkedIn",
+                  "href": "https://linkedin.com"
+                }
+              ],
+              "navLinks": [
+                {
+                  "id": "nav-home",
+                  "label": "HOME",
+                  "href": "/"
+                },
+                {
+                  "id": "nav-about",
+                  "label": "ABOUT US",
+                  "href": "/#about"
+                },
+                {
+                  "id": "nav-services",
+                  "label": "SERVICES",
+                  "href": "/#services"
+                },
+                {
+                  "id": "nav-why",
+                  "label": "WHY CHOOSE US",
+                  "href": "/#why-choose-us"
+                },
+                {
+                  "id": "nav-testimonials",
+                  "label": "TESTIMONIALS",
+                  "href": "/#testimonials"
+                },
+                {
+                  "id": "nav-faqs",
+                  "label": "FAQS",
+                  "href": "/#faqs"
+                },
+                {
+                  "id": "nav-contact",
+                  "label": "CONTACT US",
+                  "href": "/#contact"
+                }
+              ],
+              "ctaLabel": "Talk To Expert",
+              "ctaPhone": "+1 00000 00000",
+              "ctaHref": "tel:+10000000000",
+              "mobileMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "HomeServiceHero2": {
+              "titleLine1": "Professional",
+              "titleLine2": "CCTV Installation",
+              "titleLine3Prefix": "for",
+              "titleLine3Accent": "Your Safety",
+              "description": "Secure your home, office and business with expert CCTV installation and reliable surveillance solutions.",
+              "leftImage": "/hero/cctv-technician-install.webp",
+              "leftImageAlt": "Professional technician installing a security system on a wall",
+              "rightImage": "/hero/cctv-dome-camera-exterior.webp",
+              "rightImageAlt": "Modern dome CCTV camera mounted under an exterior building ceiling",
+              "brands": [
+                {
+                  "id": "brand-hikvision",
+                  "name": "HIKVISION",
+                  "primaryColor": "#d71920",
+                  "accentColor": "#58595b"
+                },
+                {
+                  "id": "brand-dahua",
+                  "name": "dahua",
+                  "tagline": "TECHNOLOGY",
+                  "primaryColor": "#e30613",
+                  "accentColor": "#111827"
+                },
+                {
+                  "id": "brand-cpplus",
+                  "name": "CP PLUS",
+                  "primaryColor": "#e11d48",
+                  "accentColor": "#111827"
+                },
+                {
+                  "id": "brand-tplink",
+                  "name": "tp-link",
+                  "primaryColor": "#00b5c8",
+                  "accentColor": "#111827"
+                },
+                {
+                  "id": "brand-imou",
+                  "name": "IMOU",
+                  "primaryColor": "#f59e0b",
+                  "accentColor": "#f59e0b"
+                },
+                {
+                  "id": "brand-ezviz",
+                  "name": "EZVIZ",
+                  "primaryColor": "#1f2937",
+                  "accentColor": "#0ea5e9"
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "HomeServiceAboutUs2": {
+              "eyebrow": "ABOUT US",
+              "titlePrefix": "Reliable",
+              "titleAccent": "CCTV Security",
+              "titleLine2": "Solutions for Your Safety",
+              "description": "We are a trusted CCTV camera installation and security solutions provider, delivering reliable, modern, and cost-effective surveillance systems for homes, offices, and businesses.",
+              "mainImage": "/about/cctv-expert-mounting.webp",
+              "mainImageAlt": "Certified technician installing security wiring and camera hardware",
+              "cameraImage": "/about/cctv-cameras-pair.webp",
+              "cameraImageAlt": "High-definition white CCTV security cameras mounted on an exterior wall",
+              "experienceCount": 10,
+              "experienceSuffix": "+ Years",
+              "experienceLabelLine1": "of Security",
+              "experienceLabelLine2": "Experience",
+              "featureTitle": "Trusted Security Partner",
+              "featureDescription": "Advanced surveillance solutions with expert installation and support.",
+              "previewImage": "/about/cctv-dome-preview-v2.webp",
+              "previewImageAlt": "White dome surveillance camera mounted on a clean exterior wall"
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "HomeServiceWhyChooseUs2": {
+              "eyebrow": "WHY CHOOSE US",
+              "titleLine1": "Your Trusted CCTV",
+              "titleAccent": "Security Partner",
+              "description": "We deliver reliable, high-quality, and cost-effective CCTV solutions with expert support and long-term service.",
+              "items": [
+                {
+                  "id": "wcu-team",
+                  "icon": "shield",
+                  "titleLine1": "Trusted &",
+                  "titleLine2": "Experienced Team"
+                },
+                {
+                  "id": "wcu-install",
+                  "icon": "tools",
+                  "titleLine1": "Professional",
+                  "titleLine2": "Installation"
+                },
+                {
+                  "id": "wcu-quality",
+                  "icon": "award",
+                  "titleLine1": "High-Quality",
+                  "titleLine2": "CCTV Cameras"
+                },
+                {
+                  "id": "wcu-support",
+                  "icon": "headset",
+                  "titleLine1": "After-Sales",
+                  "titleLine2": "Support"
+                }
+              ],
+              "image": "/why-choose-us/cctv-bullet-exterior.webp",
+              "imageAlt": "High-definition bullet CCTV camera mounted on a modern building exterior"
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "HomeServiceServices2": {
+              "titlePrefix": "Our Security",
+              "titleAccent": "Services",
+              "description": "Comprehensive CCTV and security solutions for homes, offices, and businesses.",
+              "prevLabel": "Previous service",
+              "nextLabel": "Next service",
+              "items": [
+                {
+                  "id": "srv-installation",
+                  "titleLine1": "CCTV",
+                  "titleLine2": "Installation",
+                  "image": "/services/service-cctv-installation.webp",
+                  "imageAlt": "White CCTV bullet security camera mounted on a building exterior wall"
+                },
+                {
+                  "id": "srv-maintenance",
+                  "titleLine1": "CCTV",
+                  "titleLine2": "Maintenance",
+                  "image": "/services/service-cctv-maintenance.webp",
+                  "imageAlt": "Technician performing maintenance and inspection on security equipment"
+                },
+                {
+                  "id": "srv-monitoring",
+                  "titleLine1": "Remote",
+                  "titleLine2": "Monitoring",
+                  "image": "/services/service-remote-monitoring.webp",
+                  "imageAlt": "Multiple security monitors displaying live surveillance camera feeds"
+                },
+                {
+                  "id": "srv-smarthome",
+                  "titleLine1": "Smart Home",
+                  "titleLine2": "Security",
+                  "image": "/services/service-smart-home.webp",
+                  "imageAlt": "Smartphone controlling smart home security system at the entrance"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "HomeServiceTestimonials2": {
+              "titlePrefix": "Client",
+              "titleAccent": "Testimonials",
+              "description": "Hear from our satisfied customers who trust our CCTV and security solutions.",
+              "prevLabel": "Previous testimonial",
+              "nextLabel": "Next testimonial",
+              "items": [
+                {
+                  "id": "test-1",
+                  "name": "Rajiv Sharma",
+                  "role": "Business Owner, Delhi",
+                  "quote": "Excellent service! The team installed CCTV at my office quickly and professionally. The video quality and support are outstanding.",
+                  "rating": 5,
+                  "avatar": "/testimonials/avatar-rajiv.webp",
+                  "avatarAlt": "Rajiv Sharma portrait"
+                },
+                {
+                  "id": "test-2",
+                  "name": "Priya Mehta",
+                  "role": "Homeowner, Gurgaon",
+                  "quote": "Very reliable and responsive team. They helped me choose the right CCTV setup for my home and handled the installation smoothly.",
+                  "rating": 5,
+                  "avatar": "/testimonials/avatar-priya.webp",
+                  "avatarAlt": "Priya Mehta portrait"
+                },
+                {
+                  "id": "test-3",
+                  "name": "Amit Verma",
+                  "role": "Store Owner, Noida",
+                  "quote": "Great experience from start to finish. The system works perfectly, and their after-sales support is also very good.",
+                  "rating": 5,
+                  "avatar": "/testimonials/avatar-amit.webp",
+                  "avatarAlt": "Amit Verma portrait"
+                },
+                {
+                  "id": "test-4",
+                  "name": "Vikram Nair",
+                  "role": "Warehouse Manager, Faridabad",
+                  "quote": "Top-notch camera clarity even at night. Their remote mobile monitoring setup lets me check our entire warehouse effortlessly.",
+                  "rating": 5,
+                  "avatar": "/testimonials/avatar-vikram.webp",
+                  "avatarAlt": "Vikram Nair portrait"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "HomeServiceFaq2": {
+              "eyebrow": "HAVE QUESTIONS?",
+              "titleLine1": "Frequently Asked",
+              "titleLine2": "Questions",
+              "description": "Find quick answers to common questions about our CCTV installation, systems, and support services.",
+              "image": "/faq/cctv-faq-camera.webp",
+              "imageAlt": "White bullet CCTV surveillance camera mounted on an exterior wall",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "Do you provide CCTV installation at home and office?",
+                  "answer": "Yes, we provide complete CCTV camera installation for residential homes, apartments, offices, retail shops, warehouses, and commercial buildings."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "What brands of CCTV cameras do you offer?",
+                  "answer": "We install and support trusted brands like Hikvision, Dahua, CP Plus, Uniview, and other leading security solutions, based on your requirements."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "Do you offer maintenance and after-sales support?",
+                  "answer": "Yes, we offer scheduled preventive maintenance, troubleshooting, camera realignment, and responsive after-sales technical support."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "Can I monitor my CCTV cameras on my mobile?",
+                  "answer": "Absolutely. We configure secure remote mobile and desktop viewing apps so you can watch live feeds and playback recordings from anywhere."
+                },
+                {
+                  "id": "faq-5",
+                  "question": "Is there a warranty on the cameras and installation?",
+                  "answer": "Yes, all supplied cameras and DVR/NVR hardware carry manufacturer warranties, alongside our workmanship warranty on cabling and installation."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "HomeServiceContact2": {
+              "eyebrow": "CONTACT US",
+              "titlePrefix": "Get in Touch",
+              "titleAccent": "With Us",
+              "bannerBadge": "Contact Us",
+              "image": "/contact/cctv-support-team.webp",
+              "imageAlt": "Friendly CCTVSecure customer support specialists wearing headsets",
+              "nameLabel": "Your Name",
+              "namePlaceholder": "Enter Your Name",
+              "emailLabel": "Your Email",
+              "emailPlaceholder": "Enter Your Email",
+              "phoneLabel": "Your Phone",
+              "phonePlaceholder": "Enter Your Phone",
+              "subjectLabel": "Subject",
+              "subjectPlaceholder": "Enter Subject",
+              "messageLabel": "Your Message",
+              "messagePlaceholder": "Write Your Message...",
+              "submitLabel": "Send Message",
+              "successTitle": "Message Sent Successfully",
+              "successMessage": "Thank you for contacting CCTVSecure. Our security specialist will reach out to you shortly.",
+              "resetLabel": "Send Another Message"
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "HomeServiceHero2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "HomeServiceAboutUs2"
+        },
+        {
+          "key": "Services",
+          "component": "HomeServiceServices2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "HomeServiceWhyChooseUs2"
+        },
+        {
+          "key": "Testimonials",
+          "component": "HomeServiceTestimonials2"
+        },
+        {
+          "key": "Faq",
+          "component": "HomeServiceFaq2"
+        },
+        {
+          "key": "Contact",
+          "component": "HomeServiceContact2"
+        }
+      ]
+    }
+  }
+}

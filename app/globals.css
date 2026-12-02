@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* CCTVSecure Home Service — Deep Navy Blue, Golden Yellow & Crisp White */
+  --color-primary: #0b2a4a;
+  --color-primary-dark: #071e36;
+  --color-primary-deep: #06182c;
+  --color-primary-hover: #123a63;
+  --color-primary-soft: #eef4fb;
+
+  /* Brand Golden Yellow Accent */
+  --color-accent: #f4b41a;
+
+  /* Typography Colors */
+  --color-heading: #0b2239;
+  --color-text: #4a5568;
+  --color-text-muted: #64748b;
+
+  /* Crisp White & Soft Ice Surfaces */
+  --color-bg-main: #ffffff;
+  --color-bg-soft: #f4f7fb;
+  --color-card: #ffffff;
+  --color-border: #e2e8f0;
+  --color-shadow: rgba(9, 35, 66, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  scroll-padding-top: 96px;
+}
+
+body {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow-x: clip;
+  position: relative;
+  color: var(--color-text);
+  background: var(--color-bg-main);
+  font-family: var(--font-site, system-ui, sans-serif);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.font-display-title {
+  font-family: var(--font-display-site, Georgia, serif);
+}
+
+.hero-surface {
+  background: radial-gradient(ellipse 70% 60% at 30% 45%, #eef4fb 0%, #ffffff 75%);
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 26s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
