@@ -73,20 +73,20 @@ export function Footer({ data }: FooterProps) {
         </nav>
 
         {/* Contact Info Row */}
-        <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 lg:gap-10 mb-8">
+        <div className="w-full max-w-[300px] mx-auto md:max-w-none flex flex-col md:flex-row items-start md:items-center justify-center gap-5 md:gap-8 lg:gap-10 mb-8">
           {/* Email Us */}
           <a
             href={data.emailHref}
-            className="flex items-center gap-3.5 group"
+            className="flex items-center gap-3.5 group w-full md:w-auto"
           >
             <span className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-[var(--color-accent)] text-[var(--color-primary-dark)] shrink-0 shadow-sm">
               <FaEnvelope size={16} />
             </span>
-            <div className="text-left">
+            <div className="text-left min-w-0">
               <p className="text-xs sm:text-[13px] font-bold text-white">
                 {data.emailLabel}
               </p>
-              <p className="text-xs sm:text-sm text-white/85 group-hover:text-[var(--color-accent)] transition-colors">
+              <p className="text-xs sm:text-sm text-white/85 group-hover:text-[var(--color-accent)] transition-colors break-all">
                 {data.email}
               </p>
             </div>
@@ -100,12 +100,12 @@ export function Footer({ data }: FooterProps) {
           {/* Call Us */}
           <a
             href={data.phoneHref}
-            className="flex items-center gap-3.5 group"
+            className="flex items-center gap-3.5 group w-full md:w-auto"
           >
             <span className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-[var(--color-accent)] text-[var(--color-primary-dark)] shrink-0 shadow-sm">
               <FaPhoneAlt size={15} />
             </span>
-            <div className="text-left">
+            <div className="text-left min-w-0">
               <p className="text-xs sm:text-[13px] font-bold text-white">
                 {data.phoneLabel}
               </p>
@@ -121,11 +121,11 @@ export function Footer({ data }: FooterProps) {
           />
 
           {/* Our Address */}
-          <div className="flex items-center gap-3.5">
+          <div className="flex items-center gap-3.5 w-full md:w-auto">
             <span className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-[var(--color-accent)] text-[var(--color-primary-dark)] shrink-0 shadow-sm">
               <FaMapMarkerAlt size={16} />
             </span>
-            <div className="text-left">
+            <div className="text-left min-w-0">
               <p className="text-xs sm:text-[13px] font-bold text-white">
                 {data.addressLabel}
               </p>

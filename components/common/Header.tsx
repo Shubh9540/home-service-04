@@ -12,7 +12,7 @@ import {
   FaPhoneAlt,
   FaYoutube,
 } from 'react-icons/fa';
-import { FiChevronDown, FiMenu, FiX } from 'react-icons/fi';
+import { FiMenu, FiX } from 'react-icons/fi';
 import { HomeServiceHeaderData, SocialLinkItem } from '@/types/templates.types';
 
 interface HeaderProps {
@@ -134,22 +134,18 @@ export function Header({ data }: HeaderProps) {
               >
                 {data.navLinks.map((link, idx) => {
                   const isActive = activeHref === link.href;
-                  const isServices = link.href === '/#services';
                   return (
                     <Link
                       key={`${link.id}-${idx}`}
                       href={link.href}
                       onClick={() => setActiveHref(link.href)}
-                      className={`relative inline-flex items-center gap-1 whitespace-nowrap py-2 transition-colors ${
+                      className={`relative inline-flex items-center whitespace-nowrap py-2 transition-colors ${
                         isActive
                           ? 'text-[var(--color-accent)]'
                           : 'text-white hover:text-[var(--color-accent)]'
                       }`}
                     >
                       <span>{link.label}</span>
-                      {isServices && (
-                        <FiChevronDown size={14} className="opacity-85 shrink-0" />
-                      )}
                       {isActive && (
                         <span
                           aria-hidden="true"
